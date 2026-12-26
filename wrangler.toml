@@ -1,0 +1,8 @@
+name = "secret-calc-api"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "secret_chat_db"
+database_id = "b9548575-e61d-4e10-8509-67b4e38fac7b"
